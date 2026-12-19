@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: snake-c2
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
